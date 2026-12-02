@@ -72,6 +72,7 @@ include("simplex.jl")
 include("scan.jl")
 include("minuit.jl")
 include("display.jl")
+include("display_theme.jl")  # fancy-display
 include("eigen_corr.jl")
 include("solution_modes.jl")
 include("global_min.jl")

@@ -2848,7 +2848,7 @@ function _html_escape(s::AbstractString)
     return String(take!(out))
 end
 
-function Base.show(io::IO, ::MIME"text/html", m::Minuit)
+function _show_html_upstream(io::IO, ::MIME"text/html", m::Minuit)  # fancy-display: hooked in display_theme.jl
     print(io, """<div style="font-family:monospace;font-size:0.95em">""")
     has_fit = m.fmin !== nothing
     if has_fit
